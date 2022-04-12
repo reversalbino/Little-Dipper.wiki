@@ -5,5 +5,5 @@
 <img width="928" alt="Little Dipper - Home page - 5" src="https://user-images.githubusercontent.com/64238938/163000508-9400b3a5-a11f-43a0-88d4-b9c3513c4028.png">
 <img width="928" alt="Little Dipper - Home page - 6" src="https://user-images.githubusercontent.com/64238938/163060840-434ff8fd-3453-44e0-aab0-ff1008c7015b.png"/>
 <img width="928" alt="Little Dipper - Home page - 7" src="https://user-images.githubusercontent.com/64238938/163060847-b1ce3fe3-7cb4-4a1f-af98-77b47169844e.png"/>
-<img width="928" alt="Little Dipper - Home page - 8" src="https://user-images.githubusercontent.com/64238938/163060854-45b48e6e-fccd-4db7-bb94-cd8e3a2d2ad6.png/>
+<img width="928" alt="Little Dipper - Home page - 8" src="https://user-images.githubusercontent.com/64238938/163060854-45b48e6e-fccd-4db7-bb94-cd8e3a2d2ad6.png"/>
 
