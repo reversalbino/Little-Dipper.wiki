@@ -95,7 +95,7 @@
 * Still have the pictures that were in the album appear in my profile page
 * Not see the album anymore in my list of albums
 
-## 3. PICTURES ON ALBUMS
+## 4. PICTURES ON ALBUMS
 ### CREATE
 > As a logged in user, I would like to add pictures to an album.
 #### Acceptance Criteria: I should be able to...
